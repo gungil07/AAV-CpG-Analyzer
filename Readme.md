@@ -1,4 +1,5 @@
 # AAV CpG Analyzer
+[![DOI](https://zenodo.org/badge/1261692617.svg)](https://doi.org/10.5281/zenodo.20576965)
 
 A lightweight Python GUI tool for analyzing **one DNA sequence at a time** with title-based output saving.
 
@@ -25,6 +26,12 @@ python app.py
 - Automatic figure generation (GC%, CpG/kb, Obs/Exp x 100)
 - Title-based output saving 
 - Reference interpretation guide included
+
+---
+
+## License
+Released under the MIT License
+This software is provided for research and educational use without warranty.
 
 ---
 
